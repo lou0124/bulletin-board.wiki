@@ -1,1 +1,1 @@
-[요구 사항](https://github.com/lou0124/bulletin-board/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD)
+[요구 사항](https://github.com/lou0124/bulletin-board/wiki/%EC%9A%94%EA%B5%AC-%EC%82%AC%ED%95%AD)
